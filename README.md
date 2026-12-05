@@ -4,7 +4,7 @@ An interactive Tic-Tac-Toe game developed using Python and Flask, where a player
 
 ## Live Demo
 
-[Play Tic-Tac-Toe]([](https://tic-tac-toe-j8sk.onrender.com/)]
+[Play Tic-Tac-Toe](https://tic-tac-toe-j8sk.onrender.com/)
 
 ## Features
 
